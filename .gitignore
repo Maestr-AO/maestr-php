@@ -1,0 +1,8 @@
+vendor/
+/composer.lock
+.env
+.env.*
+auth.json
+*.pem
+*.key
+.DS_Store

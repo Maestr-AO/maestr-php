@@ -1,0 +1,14 @@
+{
+    "name": "maestr/checkout",
+    "description": "Hosted checkout and verified notifications for InstaPay by Maestr",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {"psr-4": {"Maestr\\Checkout\\": "src/"}},
+    "scripts": {"test": "@php tests/client.php"},
+    "archive": {"exclude": ["/tests", "/vendor", "/composer.lock"]}
+}
