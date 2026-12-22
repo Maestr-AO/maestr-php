@@ -1,8 +1,12 @@
 # InstaPay by Maestr for PHP
 
-For PHP 8.2+ with cURL and JSON. After the alpha is available on Packagist, run `composer require maestr/checkout:0.1.0-alpha1`.
+For PHP 8.2+ with cURL and JSON.
 
-To test from a local checkout, add a Composer path repository pointing to this directory. Set the path repository’s `options.versions` entry for `maestr/checkout` to `0.1.0-alpha1` and require that version. Load your application’s Composer autoloader.
+```sh
+composer require maestr/checkout:0.1.0-alpha1
+```
+
+Load your application’s Composer autoloader.
 
 ```php
 $client = new Maestr\Checkout\Client(
@@ -20,3 +24,9 @@ Catch `Maestr\Checkout\MaestrException` for `reason`, HTTP `status` and `retryab
 ## Support
 
 For account questions, contact [support@maestr.com](mailto:support@maestr.com). Keep credentials, customer details and payment links out of public issues.
+
+## التثبيت
+
+```sh
+composer require maestr/checkout:0.1.0-alpha1
+```

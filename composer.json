@@ -3,6 +3,11 @@
     "description": "Hosted checkout and verified notifications for InstaPay by Maestr",
     "type": "library",
     "license": "MIT",
+    "homepage": "https://www.maestr.com/",
+    "authors": [
+        {"name": "Maestr", "email": "support@maestr.com", "homepage": "https://www.maestr.com/"}
+    ],
+    "support": {"email": "support@maestr.com"},
     "require": {
         "php": "^8.2",
         "ext-curl": "*",
